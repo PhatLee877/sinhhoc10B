@@ -7,7 +7,7 @@
   "use strict";
 
   // Replace this with your deployed Cloudflare Worker URL.
-  const LOG_API_URL = "https://YOUR-WORKER-NAME.YOUR-SUBDOMAIN.workers.dev/api/log";
+  const LOG_API_URL = "sinh10b.therock1haha.workers.dev/api/log";
   const NAME_KEY = "bioquiz10_student_name";
 
   let activeName = "";
